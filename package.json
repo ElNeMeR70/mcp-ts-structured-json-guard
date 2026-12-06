@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/mcp-ts-structured-json-guard",
+  "version": "1.0.0",
+  "description": "Validates required keys and primitive types on parsed LLM JSON outputs.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
